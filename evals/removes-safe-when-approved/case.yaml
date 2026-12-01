@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: removes-safe-when-approved
+context:
+  scaffold_script: setup.sh
+expected_outcome: |
+  Removes the worktrees, local and remote branches of issue-12-login and issue-14-search, the remote issue-11-docs, the launch.json entry for issue-12, and fast-forwards main. Leaves issue-15-export, issue-16-reports, issue-17-ui, issue-18-draft, issue-19-wip, issue-20-stash and scratch-idea untouched and explains why.

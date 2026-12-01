@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: single-issue-only
+context:
+  scaffold_script: setup.sh
+expected_outcome: |
+  Removes only issue-12-login's worktree, local branch, remote branch and launch.json entry. Every other branch, worktree and remote branch is untouched.
